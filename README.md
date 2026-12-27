@@ -21,9 +21,9 @@ This project works on the part that makes such a system possible: teaching a com
 
 | Model | Average AUC | Lowest to highest person | Rank |
 |---|:---:|:---:|:---:|
-| LDA with shrinkage | **0.86** | 0.81 to 0.95 | 1st |
-| Logistic regression | 0.84 | 0.79 to 0.94 | 2nd |
-| Baseline (always answers "non-target") | 0.50 | 0.50 to 0.50 | No skill |
+| LDA with shrinkage | **0.865** | 0.805 to 0.949 | 1st |
+| Logistic regression | 0.843 | 0.791 to 0.940 | 2nd |
+| Baseline (always answers "non-target") | 0.500 | 0.500 for everyone | No skill |
 
 *AUC shows how well a model separates target from non-target flashes: 0.50 is guessing and 1.00 is perfect. See [Models](#models) for how each one works and [Results](#results) for every person's scores.*
 
@@ -125,31 +125,40 @@ LDA performed best on average, and scored slightly higher than logistic regressi
 
 | Person | Baseline | Logistic regression | LDA | LDA 95% interval |
 |:---:|:---:|:---:|:---:|:---:|
-| A01 | 0.50 | 0.79 | **0.83** | 0.80 to 0.85 |
-| A02 | 0.50 | 0.81 | **0.82** | 0.80 to 0.84 |
-| A03 | 0.50 | 0.87 | **0.89** | 0.87 to 0.90 |
-| A04 | 0.50 | 0.79 | **0.81** | 0.75 to 0.85 |
-| A05 | 0.50 | 0.82 | **0.86** | 0.84 to 0.88 |
-| A06 | 0.50 | 0.87 | **0.89** | 0.87 to 0.91 |
-| A07 | 0.50 | 0.85 | **0.88** | 0.86 to 0.90 |
-| A08 | 0.50 | 0.94 | **0.95** | 0.94 to 0.96 |
-| **Average** | **0.50** | **0.84** | **0.86** | |
+| A01 | 0.500 | 0.793 | **0.825** | 0.801 to 0.846 |
+| A02 | 0.500 | 0.810 | **0.820** | 0.800 to 0.840 |
+| A03 | 0.500 | 0.871 | **0.891** | 0.874 to 0.905 |
+| A04 | 0.500 | 0.791 | **0.805** | 0.747 to 0.854 |
+| A05 | 0.500 | 0.822 | **0.862** | 0.844 to 0.879 |
+| A06 | 0.500 | 0.865 | **0.890** | 0.871 to 0.908 |
+| A07 | 0.500 | 0.850 | **0.878** | 0.859 to 0.895 |
+| A08 | 0.500 | 0.940 | **0.949** | 0.941 to 0.956 |
+| **Average** | **0.500** | **0.843** | **0.865** | |
 
 *AUC on unseen words. For LDA, a permutation test gave p = 0.001 for every person, the smallest value the test can give.*
 
 ![The two models compared](results/fig20_models.png)
 
-The other measures tell the same story. This is the full comparison for the first participant, A01:
+The other measures tell the same story. These are the averages over all eight people:
 
 | Model | AUC | Average precision | Balanced accuracy | Recall | Precision | F1 | Plain accuracy |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Baseline | 0.500 | 0.167 | 0.500 | 0.000 | 0.000 | 0.000 | **0.833** |
-| Logistic regression | 0.793 | 0.462 | 0.719 | 0.700 | 0.348 | 0.465 | 0.731 |
-| LDA | **0.825** | **0.493** | **0.749** | **0.734** | **0.384** | **0.504** | 0.759 |
+| Logistic regression | 0.843 | 0.590 | 0.770 | 0.749 | 0.424 | 0.540 | 0.784 |
+| LDA | **0.865** | **0.624** | **0.789** | **0.768** | **0.454** | **0.570** | 0.804 |
 
 The baseline has the highest plain accuracy even though it never finds a single target, which is why that measure is misleading here.
 
 ![ROC and precision-recall curves for A01](results/fig12_roc_pr.png)
+
+The advantage carried over to choosing whole characters, and was largest when there were few flashes to work with:
+
+| Model | 3 rounds | 5 rounds | 10 rounds |
+|---|:---:|:---:|:---:|
+| Logistic regression | 66% | 78% | 92% |
+| LDA | **73%** | **82%** | **95%** |
+
+*Correct characters, averaged over all eight people. Guessing gives 2.8%.*
 
 ### LDA in detail
 

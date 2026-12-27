@@ -1,0 +1,4 @@
+Model,AUC,Average precision,Balanced accuracy,Recall,Precision,F1,Plain accuracy
+Baseline,0.500,0.167,0.500,0.000,0.000,0.000,0.833
+Logistic regression,0.843,0.590,0.770,0.749,0.424,0.540,0.784
+LDA,0.865,0.624,0.789,0.768,0.454,0.570,0.804

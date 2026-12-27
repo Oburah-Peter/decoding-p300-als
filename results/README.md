@@ -8,6 +8,9 @@ These files are created by `P300_ALS_Classification.ipynb`.
 |---|---|
 | `results_by_person.csv` | Every score for each of the 8 people |
 | `character_accuracy_by_rounds.csv` | Correct characters after 1 to 10 rounds of flashes |
+| `model_auc_by_person.csv` | AUC of each model for each person, rounded to 3 decimals |
+| `model_averages.csv` | Every measure for each model, averaged over all people |
+| `character_accuracy_by_model.csv` | Correct characters for each model after 3, 5 and 10 rounds |
 | `summary.md` | The main numbers in sentences |
 
 ## Figures
@@ -37,4 +40,5 @@ These files are created by `P300_ALS_Classification.ipynb`.
 | 21 | [fig21_accuracy_by_rounds.png](fig21_accuracy_by_rounds.png) | How many rounds are needed? |
 | 22 | [fig22_itr.png](fig22_itr.png) | Speed against accuracy |
 | 23 | [fig23_learning_curve.png](fig23_learning_curve.png) | How much training data is needed? |
+| 24 | [fig24_six_options.png](fig24_six_options.png) | Would fewer options be easier? |
 | 25 | [fig25_new_person.png](fig25_new_person.png) | Personal training against no training |
