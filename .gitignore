@@ -1,0 +1,8 @@
+# Dataset files: do not share these (see the data license)
+*.mat
+*.zip
+als_data/
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
