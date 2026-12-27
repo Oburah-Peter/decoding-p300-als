@@ -5,5 +5,5 @@
 - **8 of 8** people scored above chance in a permutation test (p < 0.05, not corrected for multiple tests).
 - With 10 rounds of flashes, **95%** of characters were correct on average, from 83% to 100%. Guessing is 2.8%.
 - **8 of 8** people reached 80% correct characters within 10 rounds.
-- In the simulated six-command task, **96%** of choices were correct on average with 10 rounds. Guessing is 16.7%.
+- In a simulated six-option menu, **96%** of choices were correct on average with 10 rounds. Guessing is 16.7%.
 - Without personal training, the average AUC was **0.79**.

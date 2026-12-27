@@ -1,6 +1,6 @@
 # Results
 
-These files are created by `P300_ALS_Accessible_AV_Project.ipynb`.
+These files are created by `P300_ALS_Classification.ipynb`.
 
 ## Tables
 
@@ -37,5 +37,4 @@ These files are created by `P300_ALS_Accessible_AV_Project.ipynb`.
 | 21 | [fig21_accuracy_by_rounds.png](fig21_accuracy_by_rounds.png) | How many rounds are needed? |
 | 22 | [fig22_itr.png](fig22_itr.png) | Speed against accuracy |
 | 23 | [fig23_learning_curve.png](fig23_learning_curve.png) | How much training data is needed? |
-| 24 | [fig24_ride_commands.png](fig24_ride_commands.png) | A thought experiment: six ride commands |
 | 25 | [fig25_new_person.png](fig25_new_person.png) | Personal training against no training |
